@@ -86,8 +86,8 @@ if (host && canvas) {
     mesh(new THREE.CylinderGeometry(.12*size,.2*size,.95*size,7),mat(0x946144),0,.45*size,0,1,1,1,g);
     const leafMat=mat(tint);
     mesh(new THREE.IcosahedronGeometry(.63*size,1),leafMat,0,1.25*size,0,1,1.06,1,g);
-    mesh(new THREE.IcosahedronGeometry(.45*size,1),mat(THREE.Color(tint).multiplyScalar(1.08)), -.34*size,1.07*size,.12*size,1,1,1,g);
-    mesh(new THREE.IcosahedronGeometry(.41*size,1),mat(THREE.Color(tint).multiplyScalar(.86)), .3*size,1.02*size,-.08*size,1,1,1,g);
+    mesh(new THREE.IcosahedronGeometry(.45*size,1),mat(new THREE.Color(tint).multiplyScalar(1.08)), -.34*size,1.07*size,.12*size,1,1,1,g);
+    mesh(new THREE.IcosahedronGeometry(.41*size,1),mat(new THREE.Color(tint).multiplyScalar(.86)), .3*size,1.02*size,-.08*size,1,1,1,g);
     return g;
   }
   [[-8.2,2.4,1.15],[-7.2,3.3,.9],[-6.8,-3.9,.95],[-4.4,-4.1,1.05],[-3.1,3.9,.85],[-.2,3.8,.95],[2.4,3.7,1.05],[4.3,3.7,.9],[8.3,2.8,1.05],[8.1,-3.4,1.05],[4.5,-3.9,.8],[-8.3,-1.2,.75]].forEach((t,i)=>tree(t[0],t[1],t[2],[0x54b67a,0x55aa7a,0x6ac28a,0x498f70][i%4]));
